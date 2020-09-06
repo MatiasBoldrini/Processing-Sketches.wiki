@@ -35,6 +35,8 @@ Se inicializa el Objeto TextBox, Luego de eso se le dan 8 parámetros:
 
 `Nota :` Cualquiera de estos dos argumentos pueden usarse, la diferencia es que el "int" solo permitirá ingresar al textBox numeros
 
+***
+
 ## Métodos
 
 * `getNumbers()` Devuelve el valor **float** del Textbox
