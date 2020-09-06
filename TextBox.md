@@ -37,7 +37,7 @@ Se inicializa el Objeto TextBox, Luego de eso se le dan 8 parámetros:
 
 ## Métodos
 
-* `getNumbers()` Devuelve el valor **float ** del Textbox
+* `getNumbers()` Devuelve el valor **float** del Textbox
 * `getText()` Devuelve el texto del TextBox
 * `setText(_texto_a_cambiar_)` Cambia el texto del TextBox
 * `estoySobreElBoton()` Devuelve un valor **booleano** dependiendo si el mouse esta sobre el textbox
