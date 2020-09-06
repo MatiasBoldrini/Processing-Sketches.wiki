@@ -1,4 +1,4 @@
-## [Donde encuentro la librería Textbox?](https://github.com/MatiasBoldrini/Processing-Sketches/tree/master/2020/TextBox)
+### [Donde encuentro la librería Textbox?](https://github.com/MatiasBoldrini/Processing-Sketches/tree/master/2020/TextBox)
 
 ## Como usar la Librería TextBox?
 `TextBox tv1;` <- Se declara un objeto
@@ -34,3 +34,10 @@ Se inicializa el Objeto TextBox, Luego de eso se le dan 8 parámetros:
 * `textBox.detectData("int");`
 
 `Nota :` Cualquiera de estos dos argumentos pueden usarse, la diferencia es que el "int" solo permitirá ingresar al textBox numeros
+
+## Métodos
+
+* `getNumbers()` Devuelve el valor **float ** del Textbox
+* `getText()` Devuelve el texto del TextBox
+* `setText(_texto_a_cambiar_)` Cambia el texto del TextBox
+* `estoySobreElBoton()` Devuelve un valor **booleano** dependiendo si el mouse esta sobre el textbox
